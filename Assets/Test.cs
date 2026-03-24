@@ -9,7 +9,7 @@ public class Test : MonoBehaviour
     }
 
     // Update is called once per frame
-    //추가 된 부분입니다 (깃허브 공부용)
+    //추가 된 부분입니다 (깃허브 공부용) 조성민 이다연
     void Update()
     {
         
